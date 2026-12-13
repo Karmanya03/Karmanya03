@@ -191,14 +191,14 @@
 </g>
   <path d="M47 546V532H121L133 546" fill="#151313" stroke="#8f312f" stroke-width="1.2"/>
   <text x="62" y="574" class="micro red">05</text>
-  <a xlink:href="https://github.com/Karmanya03/Cinder" target="_blank" rel="noopener noreferrer">
-  <text x="99" y="575" class="serif white">Cinder</text>
+  <a xlink:href="https://github.com/Karmanya03/RusmuX" target="_blank" rel="noopener noreferrer">
+  <text x="99" y="575" class="serif white">RusmuX</text>
   </a>
   <text x="63" y="608" class="small soft"></text>
   <path d="M63 647H571" class="rule"/>
   <text x="63" y="676" class="micro gold">RUST</text>
   <text x="571" y="676" text-anchor="end" class="micro white">✳ 0   ⑂ 0</text>
-  <text x="571" y="700" text-anchor="end" class="micro soft">PUSHED 19 OCT</text>
+  <text x="571" y="700" text-anchor="end" class="micro soft">PUSHED 13 DEC</text>
 
   <path d="M607 546H1147V715H607Z" fill="#101011" stroke="#3b3630" stroke-width="1" class="card-edge"/>
   <defs>
@@ -218,12 +218,12 @@
 </g>
   <path d="M607 546V532H681L693 546" fill="#151313" stroke="#8f312f" stroke-width="1.2"/>
   <text x="622" y="574" class="micro red">06</text>
-  <a xlink:href="https://github.com/Karmanya03/Grym" target="_blank" rel="noopener noreferrer">
-  <text x="659" y="575" class="serif white">Grym</text>
+  <a xlink:href="https://github.com/Karmanya03/Cinder" target="_blank" rel="noopener noreferrer">
+  <text x="659" y="575" class="serif white">Cinder</text>
   </a>
-  <text x="623" y="608" class="small soft"><tspan x="623" dy="0">Scope-enforced security assessment platform for</tspan><tspan x="623" dy="22">explicitly authorized engagements.</tspan></text>
+  <text x="623" y="608" class="small soft"></text>
   <path d="M623 647H1131" class="rule"/>
   <text x="623" y="676" class="micro gold">RUST</text>
   <text x="1131" y="676" text-anchor="end" class="micro white">✳ 0   ⑂ 0</text>
-  <text x="1131" y="700" text-anchor="end" class="micro soft">PUSHED 08 SEP</text>
+  <text x="1131" y="700" text-anchor="end" class="micro soft">PUSHED 19 OCT</text>
 </svg>
