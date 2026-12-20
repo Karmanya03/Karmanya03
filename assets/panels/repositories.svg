@@ -198,7 +198,7 @@
   <path d="M63 647H571" class="rule"/>
   <text x="63" y="676" class="micro gold">RUST</text>
   <text x="571" y="676" text-anchor="end" class="micro white">✳ 0   ⑂ 0</text>
-  <text x="571" y="700" text-anchor="end" class="micro soft">PUSHED 14 DEC</text>
+  <text x="571" y="700" text-anchor="end" class="micro soft">PUSHED 20 DEC</text>
 
   <path d="M607 546H1147V715H607Z" fill="#101011" stroke="#3b3630" stroke-width="1" class="card-edge"/>
   <defs>
