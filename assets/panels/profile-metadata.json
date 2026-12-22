@@ -3,17 +3,17 @@
   "name": "Karmanya Ravindra",
   "bio": "|| Offensive Security • Red Teaming • Security Engineering • Game Developement ||",
   "created_at": "2019-09-01T15:22:11Z",
-  "generated_at": "2026-12-22T10:09Z",
+  "generated_at": "2026-12-22T15:46Z",
   "totals": {
     "repos": 44,
     "stars": 45,
     "forks": 3,
-    "followers": 35,
+    "followers": 36,
     "following": 34,
-    "commits": 729,
-    "prs": 11,
+    "commits": 743,
+    "prs": 18,
     "issues": 0,
-    "unique_languages": 16,
+    "unique_languages": 17,
     "active_90": 4
   },
   "limits": {
@@ -24,7 +24,7 @@
   "top_languages": [
     [
       "Rust",
-      14317241
+      14569682
     ],
     [
       "Python",
@@ -44,11 +44,11 @@
     ],
     [
       "Shell",
-      90549
+      93020
     ],
     [
       "PowerShell",
-      60195
+      69005
     ],
     [
       "C",
@@ -77,6 +77,10 @@
     [
       "Ruby",
       1166
+    ],
+    [
+      "Inno Setup",
+      1019
     ],
     [
       "WGSL",
@@ -351,18 +355,20 @@
         "CSS": 256
       }
     },
-    "Karmanya03/Karmanya03": {
-      "pushed_at": "2026-12-22T08:01:25Z",
+    "Karmanya03/RusmuX": {
+      "pushed_at": "2026-12-22T15:31:36Z",
       "languages": {
-        "Python": 84783
+        "Rust": 347727,
+        "Shell": 18960,
+        "PowerShell": 8810,
+        "Inno Setup": 1019,
+        "WGSL": 985
       }
     },
-    "Karmanya03/RusmuX": {
-      "pushed_at": "2026-12-22T10:05:57Z",
+    "Karmanya03/Karmanya03": {
+      "pushed_at": "2026-12-22T10:09:18Z",
       "languages": {
-        "Rust": 95286,
-        "Shell": 16489,
-        "WGSL": 985
+        "Python": 84783
       }
     }
   },
@@ -419,7 +425,7 @@
       "stars": 0,
       "forks": 0,
       "language": "Rust",
-      "pushed_at": "2026-12-22T10:05:57Z",
+      "pushed_at": "2026-12-22T15:31:36Z",
       "date_label": "PUSHED"
     },
     {
@@ -435,6 +441,773 @@
     }
   ],
   "activity": [
+    {
+      "type": "PullRequestEvent",
+      "created_at": "2026-12-22T15:26:43Z",
+      "repo": "Karmanya03/RusmuX",
+      "url": "https://github.com/Karmanya03/RusmuX",
+      "payload": {
+        "action": "merged",
+        "number": 13,
+        "pull_request": {
+          "url": "https://api.github.com/repos/Karmanya03/RusmuX/pulls/13",
+          "id": 5976872669,
+          "number": 13,
+          "head": {
+            "ref": "feat/focus-reporting",
+            "sha": "1c044fae153510442623d2aeb24b194ff9898bd8",
+            "repo": {
+              "id": 1495257414,
+              "url": "https://api.github.com/repos/Karmanya03/RusmuX",
+              "name": "RusmuX"
+            }
+          },
+          "base": {
+            "ref": "main",
+            "sha": "edbf740ea3b3df9d1be89157c4dc398cfb7c1415",
+            "repo": {
+              "id": 1495257414,
+              "url": "https://api.github.com/repos/Karmanya03/RusmuX",
+              "name": "RusmuX"
+            }
+          }
+        }
+      },
+      "summary": "Merged pull request"
+    },
+    {
+      "type": "PullRequestEvent",
+      "created_at": "2026-12-22T15:26:07Z",
+      "repo": "Karmanya03/RusmuX",
+      "url": "https://github.com/Karmanya03/RusmuX",
+      "payload": {
+        "action": "merged",
+        "number": 12,
+        "pull_request": {
+          "url": "https://api.github.com/repos/Karmanya03/RusmuX/pulls/12",
+          "id": 5976306732,
+          "number": 12,
+          "head": {
+            "ref": "docs/v2.2-release-readme",
+            "sha": "a6467241320db809b3d70dd73e135f038e3708ce",
+            "repo": {
+              "id": 1495257414,
+              "url": "https://api.github.com/repos/Karmanya03/RusmuX",
+              "name": "RusmuX"
+            }
+          },
+          "base": {
+            "ref": "main",
+            "sha": "edbf740ea3b3df9d1be89157c4dc398cfb7c1415",
+            "repo": {
+              "id": 1495257414,
+              "url": "https://api.github.com/repos/Karmanya03/RusmuX",
+              "name": "RusmuX"
+            }
+          }
+        }
+      },
+      "summary": "Merged pull request"
+    },
+    {
+      "type": "PushEvent",
+      "created_at": "2026-12-22T10:05:57Z",
+      "repo": "Karmanya03/RusmuX",
+      "url": "https://github.com/Karmanya03/RusmuX",
+      "payload": {
+        "repository_id": 1495257414,
+        "push_id": 55937153930,
+        "ref": "refs/heads/release/v2.1.0",
+        "head": "4589accbdeb1d64fd02434e181adfc0844bbff63",
+        "before": "563505906729131f7e1ab298c51610c57e9bbec8"
+      },
+      "summary": "Pushed changes"
+    },
+    {
+      "type": "PullRequestEvent",
+      "created_at": "2026-12-22T13:22:10Z",
+      "repo": "Karmanya03/RusmuX",
+      "url": "https://github.com/Karmanya03/RusmuX",
+      "payload": {
+        "action": "assigned",
+        "number": 13,
+        "pull_request": {
+          "url": "https://api.github.com/repos/Karmanya03/RusmuX/pulls/13",
+          "id": 5976872669,
+          "number": 13,
+          "head": {
+            "ref": "feat/focus-reporting",
+            "sha": "1c044fae153510442623d2aeb24b194ff9898bd8",
+            "repo": {
+              "id": 1495257414,
+              "url": "https://api.github.com/repos/Karmanya03/RusmuX",
+              "name": "RusmuX"
+            }
+          },
+          "base": {
+            "ref": "main",
+            "sha": "edbf740ea3b3df9d1be89157c4dc398cfb7c1415",
+            "repo": {
+              "id": 1495257414,
+              "url": "https://api.github.com/repos/Karmanya03/RusmuX",
+              "name": "RusmuX"
+            }
+          }
+        },
+        "assignee": {
+          "login": "Karmanya03",
+          "id": 54773581,
+          "node_id": "MDQ6VXNlcjU0NzczNTgx",
+          "avatar_url": "https://avatars.githubusercontent.com/u/54773581?v=4",
+          "gravatar_id": "",
+          "url": "https://api.github.com/users/Karmanya03",
+          "html_url": "https://github.com/Karmanya03",
+          "followers_url": "https://api.github.com/users/Karmanya03/followers",
+          "following_url": "https://api.github.com/users/Karmanya03/following{/other_user}",
+          "gists_url": "https://api.github.com/users/Karmanya03/gists{/gist_id}",
+          "starred_url": "https://api.github.com/users/Karmanya03/starred{/owner}{/repo}",
+          "subscriptions_url": "https://api.github.com/users/Karmanya03/subscriptions",
+          "organizations_url": "https://api.github.com/users/Karmanya03/orgs",
+          "repos_url": "https://api.github.com/users/Karmanya03/repos",
+          "events_url": "https://api.github.com/users/Karmanya03/events{/privacy}",
+          "received_events_url": "https://api.github.com/users/Karmanya03/received_events",
+          "type": "User",
+          "user_view_type": "public",
+          "site_admin": false
+        },
+        "assignees": [
+          {
+            "login": "Karmanya03",
+            "id": 54773581,
+            "node_id": "MDQ6VXNlcjU0NzczNTgx",
+            "avatar_url": "https://avatars.githubusercontent.com/u/54773581?v=4",
+            "gravatar_id": "",
+            "url": "https://api.github.com/users/Karmanya03",
+            "html_url": "https://github.com/Karmanya03",
+            "followers_url": "https://api.github.com/users/Karmanya03/followers",
+            "following_url": "https://api.github.com/users/Karmanya03/following{/other_user}",
+            "gists_url": "https://api.github.com/users/Karmanya03/gists{/gist_id}",
+            "starred_url": "https://api.github.com/users/Karmanya03/starred{/owner}{/repo}",
+            "subscriptions_url": "https://api.github.com/users/Karmanya03/subscriptions",
+            "organizations_url": "https://api.github.com/users/Karmanya03/orgs",
+            "repos_url": "https://api.github.com/users/Karmanya03/repos",
+            "events_url": "https://api.github.com/users/Karmanya03/events{/privacy}",
+            "received_events_url": "https://api.github.com/users/Karmanya03/received_events",
+            "type": "User",
+            "user_view_type": "public",
+            "site_admin": false
+          }
+        ]
+      },
+      "summary": "Assigned pull request"
+    },
+    {
+      "type": "PullRequestEvent",
+      "created_at": "2026-12-22T12:54:09Z",
+      "repo": "Karmanya03/RusmuX",
+      "url": "https://github.com/Karmanya03/RusmuX",
+      "payload": {
+        "action": "assigned",
+        "number": 12,
+        "pull_request": {
+          "url": "https://api.github.com/repos/Karmanya03/RusmuX/pulls/12",
+          "id": 5976306732,
+          "number": 12,
+          "head": {
+            "ref": "docs/v2.2-release-readme",
+            "sha": "a6467241320db809b3d70dd73e135f038e3708ce",
+            "repo": {
+              "id": 1495257414,
+              "url": "https://api.github.com/repos/Karmanya03/RusmuX",
+              "name": "RusmuX"
+            }
+          },
+          "base": {
+            "ref": "main",
+            "sha": "edbf740ea3b3df9d1be89157c4dc398cfb7c1415",
+            "repo": {
+              "id": 1495257414,
+              "url": "https://api.github.com/repos/Karmanya03/RusmuX",
+              "name": "RusmuX"
+            }
+          }
+        },
+        "assignee": {
+          "login": "Karmanya03",
+          "id": 54773581,
+          "node_id": "MDQ6VXNlcjU0NzczNTgx",
+          "avatar_url": "https://avatars.githubusercontent.com/u/54773581?v=4",
+          "gravatar_id": "",
+          "url": "https://api.github.com/users/Karmanya03",
+          "html_url": "https://github.com/Karmanya03",
+          "followers_url": "https://api.github.com/users/Karmanya03/followers",
+          "following_url": "https://api.github.com/users/Karmanya03/following{/other_user}",
+          "gists_url": "https://api.github.com/users/Karmanya03/gists{/gist_id}",
+          "starred_url": "https://api.github.com/users/Karmanya03/starred{/owner}{/repo}",
+          "subscriptions_url": "https://api.github.com/users/Karmanya03/subscriptions",
+          "organizations_url": "https://api.github.com/users/Karmanya03/orgs",
+          "repos_url": "https://api.github.com/users/Karmanya03/repos",
+          "events_url": "https://api.github.com/users/Karmanya03/events{/privacy}",
+          "received_events_url": "https://api.github.com/users/Karmanya03/received_events",
+          "type": "User",
+          "user_view_type": "public",
+          "site_admin": false
+        },
+        "assignees": [
+          {
+            "login": "Karmanya03",
+            "id": 54773581,
+            "node_id": "MDQ6VXNlcjU0NzczNTgx",
+            "avatar_url": "https://avatars.githubusercontent.com/u/54773581?v=4",
+            "gravatar_id": "",
+            "url": "https://api.github.com/users/Karmanya03",
+            "html_url": "https://github.com/Karmanya03",
+            "followers_url": "https://api.github.com/users/Karmanya03/followers",
+            "following_url": "https://api.github.com/users/Karmanya03/following{/other_user}",
+            "gists_url": "https://api.github.com/users/Karmanya03/gists{/gist_id}",
+            "starred_url": "https://api.github.com/users/Karmanya03/starred{/owner}{/repo}",
+            "subscriptions_url": "https://api.github.com/users/Karmanya03/subscriptions",
+            "organizations_url": "https://api.github.com/users/Karmanya03/orgs",
+            "repos_url": "https://api.github.com/users/Karmanya03/repos",
+            "events_url": "https://api.github.com/users/Karmanya03/events{/privacy}",
+            "received_events_url": "https://api.github.com/users/Karmanya03/received_events",
+            "type": "User",
+            "user_view_type": "public",
+            "site_admin": false
+          }
+        ]
+      },
+      "summary": "Assigned pull request"
+    },
+    {
+      "type": "PullRequestReviewEvent",
+      "created_at": "2026-12-22T13:52:04Z",
+      "repo": "Karmanya03/RusmuX",
+      "url": "https://github.com/Karmanya03/RusmuX",
+      "payload": {
+        "review": {
+          "id": 6461222095,
+          "node_id": "PRR_kwDOWR_RRs8AAAABgR5szw",
+          "user": {
+            "login": "Karmanya03",
+            "id": 54773581,
+            "node_id": "MDQ6VXNlcjU0NzczNTgx",
+            "avatar_url": "https://avatars.githubusercontent.com/u/54773581?v=4",
+            "gravatar_id": "",
+            "url": "https://api.github.com/users/Karmanya03",
+            "html_url": "https://github.com/Karmanya03",
+            "followers_url": "https://api.github.com/users/Karmanya03/followers",
+            "following_url": "https://api.github.com/users/Karmanya03/following{/other_user}",
+            "gists_url": "https://api.github.com/users/Karmanya03/gists{/gist_id}",
+            "starred_url": "https://api.github.com/users/Karmanya03/starred{/owner}{/repo}",
+            "subscriptions_url": "https://api.github.com/users/Karmanya03/subscriptions",
+            "organizations_url": "https://api.github.com/users/Karmanya03/orgs",
+            "repos_url": "https://api.github.com/users/Karmanya03/repos",
+            "events_url": "https://api.github.com/users/Karmanya03/events{/privacy}",
+            "received_events_url": "https://api.github.com/users/Karmanya03/received_events",
+            "type": "User",
+            "user_view_type": "public",
+            "site_admin": false
+          },
+          "body": "👍",
+          "commit_id": "a6467241320db809b3d70dd73e135f038e3708ce",
+          "state": "commented",
+          "html_url": "https://github.com/Karmanya03/RusmuX/pull/12#pullrequestreview-6461222095",
+          "pull_request_url": "https://api.github.com/repos/Karmanya03/RusmuX/pulls/12",
+          "_links": {
+            "html": {
+              "href": "https://github.com/Karmanya03/RusmuX/pull/12#pullrequestreview-6461222095"
+            },
+            "pull_request": {
+              "href": "https://api.github.com/repos/Karmanya03/RusmuX/pulls/12"
+            }
+          },
+          "submitted_at": "2026-12-22T13:51:57Z",
+          "updated_at": "2026-12-22T13:51:57Z"
+        },
+        "pull_request": {
+          "url": "https://api.github.com/repos/Karmanya03/RusmuX/pulls/12",
+          "id": 5976306732,
+          "number": 12,
+          "head": {
+            "ref": "docs/v2.2-release-readme",
+            "sha": "a6467241320db809b3d70dd73e135f038e3708ce",
+            "repo": {
+              "id": 1495257414,
+              "url": "https://api.github.com/repos/Karmanya03/RusmuX",
+              "name": "RusmuX"
+            }
+          },
+          "base": {
+            "ref": "main",
+            "sha": "edbf740ea3b3df9d1be89157c4dc398cfb7c1415",
+            "repo": {
+              "id": 1495257414,
+              "url": "https://api.github.com/repos/Karmanya03/RusmuX",
+              "name": "RusmuX"
+            }
+          }
+        },
+        "action": "created"
+      },
+      "summary": "PullRequestReview"
+    },
+    {
+      "type": "PullRequestEvent",
+      "created_at": "2026-12-22T13:22:10Z",
+      "repo": "Karmanya03/RusmuX",
+      "url": "https://github.com/Karmanya03/RusmuX",
+      "payload": {
+        "action": "opened",
+        "number": 13,
+        "pull_request": {
+          "url": "https://api.github.com/repos/Karmanya03/RusmuX/pulls/13",
+          "id": 5976872669,
+          "number": 13,
+          "head": {
+            "ref": "feat/focus-reporting",
+            "sha": "1c044fae153510442623d2aeb24b194ff9898bd8",
+            "repo": {
+              "id": 1495257414,
+              "url": "https://api.github.com/repos/Karmanya03/RusmuX",
+              "name": "RusmuX"
+            }
+          },
+          "base": {
+            "ref": "main",
+            "sha": "edbf740ea3b3df9d1be89157c4dc398cfb7c1415",
+            "repo": {
+              "id": 1495257414,
+              "url": "https://api.github.com/repos/Karmanya03/RusmuX",
+              "name": "RusmuX"
+            }
+          }
+        }
+      },
+      "summary": "Opened pull request"
+    },
+    {
+      "type": "PullRequestEvent",
+      "created_at": "2026-12-22T12:54:09Z",
+      "repo": "Karmanya03/RusmuX",
+      "url": "https://github.com/Karmanya03/RusmuX",
+      "payload": {
+        "action": "opened",
+        "number": 12,
+        "pull_request": {
+          "url": "https://api.github.com/repos/Karmanya03/RusmuX/pulls/12",
+          "id": 5976306732,
+          "number": 12,
+          "head": {
+            "ref": "docs/v2.2-release-readme",
+            "sha": "a6467241320db809b3d70dd73e135f038e3708ce",
+            "repo": {
+              "id": 1495257414,
+              "url": "https://api.github.com/repos/Karmanya03/RusmuX",
+              "name": "RusmuX"
+            }
+          },
+          "base": {
+            "ref": "main",
+            "sha": "edbf740ea3b3df9d1be89157c4dc398cfb7c1415",
+            "repo": {
+              "id": 1495257414,
+              "url": "https://api.github.com/repos/Karmanya03/RusmuX",
+              "name": "RusmuX"
+            }
+          }
+        }
+      },
+      "summary": "Opened pull request"
+    },
+    {
+      "type": "PullRequestEvent",
+      "created_at": "2026-12-22T12:53:25Z",
+      "repo": "Karmanya03/RusmuX",
+      "url": "https://github.com/Karmanya03/RusmuX",
+      "payload": {
+        "action": "merged",
+        "number": 11,
+        "pull_request": {
+          "url": "https://api.github.com/repos/Karmanya03/RusmuX/pulls/11",
+          "id": 5976076755,
+          "number": 11,
+          "head": {
+            "ref": "feat/workspace-cwd-restore",
+            "sha": "01a5428e3fd73b005d77ff6fc24b166ed072c1dd",
+            "repo": {
+              "id": 1495257414,
+              "url": "https://api.github.com/repos/Karmanya03/RusmuX",
+              "name": "RusmuX"
+            }
+          },
+          "base": {
+            "ref": "main",
+            "sha": "7ecd56ba51207c983c11a121b3932d0ea63657df",
+            "repo": {
+              "id": 1495257414,
+              "url": "https://api.github.com/repos/Karmanya03/RusmuX",
+              "name": "RusmuX"
+            }
+          }
+        }
+      },
+      "summary": "Merged pull request"
+    },
+    {
+      "type": "PushEvent",
+      "created_at": "2026-12-22T09:34:39Z",
+      "repo": "Karmanya03/RusmuX",
+      "url": "https://github.com/Karmanya03/RusmuX",
+      "payload": {
+        "repository_id": 1495257414,
+        "push_id": 55932197165,
+        "ref": "refs/heads/main",
+        "head": "b8c9e22a317467c28102e0ee4cab5b756481cc58",
+        "before": "ada55e57d0acd7e8d8ba7b3c683bf18da8356a22"
+      },
+      "summary": "Pushed changes"
+    },
+    {
+      "type": "PullRequestEvent",
+      "created_at": "2026-12-22T12:42:41Z",
+      "repo": "Karmanya03/RusmuX",
+      "url": "https://github.com/Karmanya03/RusmuX",
+      "payload": {
+        "action": "opened",
+        "number": 11,
+        "pull_request": {
+          "url": "https://api.github.com/repos/Karmanya03/RusmuX/pulls/11",
+          "id": 5976076755,
+          "number": 11,
+          "head": {
+            "ref": "feat/workspace-cwd-restore",
+            "sha": "01a5428e3fd73b005d77ff6fc24b166ed072c1dd",
+            "repo": {
+              "id": 1495257414,
+              "url": "https://api.github.com/repos/Karmanya03/RusmuX",
+              "name": "RusmuX"
+            }
+          },
+          "base": {
+            "ref": "main",
+            "sha": "7ecd56ba51207c983c11a121b3932d0ea63657df",
+            "repo": {
+              "id": 1495257414,
+              "url": "https://api.github.com/repos/Karmanya03/RusmuX",
+              "name": "RusmuX"
+            }
+          }
+        }
+      },
+      "summary": "Opened pull request"
+    },
+    {
+      "type": "PullRequestEvent",
+      "created_at": "2026-12-22T11:46:33Z",
+      "repo": "Karmanya03/RusmuX",
+      "url": "https://github.com/Karmanya03/RusmuX",
+      "payload": {
+        "action": "merged",
+        "number": 10,
+        "pull_request": {
+          "url": "https://api.github.com/repos/Karmanya03/RusmuX/pulls/10",
+          "id": 5974782511,
+          "number": 10,
+          "head": {
+            "ref": "feat/render-profiling",
+            "sha": "3d5578db4c2471085ffef1de0ac8a924ebd20efb",
+            "repo": {
+              "id": 1495257414,
+              "url": "https://api.github.com/repos/Karmanya03/RusmuX",
+              "name": "RusmuX"
+            }
+          },
+          "base": {
+            "ref": "main",
+            "sha": "649493acd9ee2cfd643af7e71449c8b8ad7a0890",
+            "repo": {
+              "id": 1495257414,
+              "url": "https://api.github.com/repos/Karmanya03/RusmuX",
+              "name": "RusmuX"
+            }
+          }
+        }
+      },
+      "summary": "Merged pull request"
+    },
+    {
+      "type": "PullRequestEvent",
+      "created_at": "2026-12-22T11:37:22Z",
+      "repo": "Karmanya03/RusmuX",
+      "url": "https://github.com/Karmanya03/RusmuX",
+      "payload": {
+        "action": "opened",
+        "number": 10,
+        "pull_request": {
+          "url": "https://api.github.com/repos/Karmanya03/RusmuX/pulls/10",
+          "id": 5974782511,
+          "number": 10,
+          "head": {
+            "ref": "feat/render-profiling",
+            "sha": "3d5578db4c2471085ffef1de0ac8a924ebd20efb",
+            "repo": {
+              "id": 1495257414,
+              "url": "https://api.github.com/repos/Karmanya03/RusmuX",
+              "name": "RusmuX"
+            }
+          },
+          "base": {
+            "ref": "main",
+            "sha": "649493acd9ee2cfd643af7e71449c8b8ad7a0890",
+            "repo": {
+              "id": 1495257414,
+              "url": "https://api.github.com/repos/Karmanya03/RusmuX",
+              "name": "RusmuX"
+            }
+          }
+        }
+      },
+      "summary": "Opened pull request"
+    },
+    {
+      "type": "PullRequestEvent",
+      "created_at": "2026-12-22T11:34:34Z",
+      "repo": "Karmanya03/RusmuX",
+      "url": "https://github.com/Karmanya03/RusmuX",
+      "payload": {
+        "action": "merged",
+        "number": 9,
+        "pull_request": {
+          "url": "https://api.github.com/repos/Karmanya03/RusmuX/pulls/9",
+          "id": 5974564565,
+          "number": 9,
+          "head": {
+            "ref": "feat/vt-compatibility-conformance",
+            "sha": "568f019c873c7ec7b8210cf9bc48817b1c21516a",
+            "repo": {
+              "id": 1495257414,
+              "url": "https://api.github.com/repos/Karmanya03/RusmuX",
+              "name": "RusmuX"
+            }
+          },
+          "base": {
+            "ref": "main",
+            "sha": "b61694f335e6b68a176b0eed828c71433509b5f9",
+            "repo": {
+              "id": 1495257414,
+              "url": "https://api.github.com/repos/Karmanya03/RusmuX",
+              "name": "RusmuX"
+            }
+          }
+        }
+      },
+      "summary": "Merged pull request"
+    },
+    {
+      "type": "PullRequestEvent",
+      "created_at": "2026-12-22T11:26:47Z",
+      "repo": "Karmanya03/RusmuX",
+      "url": "https://github.com/Karmanya03/RusmuX",
+      "payload": {
+        "action": "opened",
+        "number": 9,
+        "pull_request": {
+          "url": "https://api.github.com/repos/Karmanya03/RusmuX/pulls/9",
+          "id": 5974564565,
+          "number": 9,
+          "head": {
+            "ref": "feat/vt-compatibility-conformance",
+            "sha": "568f019c873c7ec7b8210cf9bc48817b1c21516a",
+            "repo": {
+              "id": 1495257414,
+              "url": "https://api.github.com/repos/Karmanya03/RusmuX",
+              "name": "RusmuX"
+            }
+          },
+          "base": {
+            "ref": "main",
+            "sha": "b61694f335e6b68a176b0eed828c71433509b5f9",
+            "repo": {
+              "id": 1495257414,
+              "url": "https://api.github.com/repos/Karmanya03/RusmuX",
+              "name": "RusmuX"
+            }
+          }
+        }
+      },
+      "summary": "Opened pull request"
+    },
+    {
+      "type": "PullRequestEvent",
+      "created_at": "2026-12-22T10:45:19Z",
+      "repo": "Karmanya03/RusmuX",
+      "url": "https://github.com/Karmanya03/RusmuX",
+      "payload": {
+        "action": "merged",
+        "number": 8,
+        "pull_request": {
+          "url": "https://api.github.com/repos/Karmanya03/RusmuX/pulls/8",
+          "id": 5973611714,
+          "number": 8,
+          "head": {
+            "ref": "fix/release-sbom-attest",
+            "sha": "f45ed0b6d711e72190f40c137bb5e9fdcb1d3732",
+            "repo": {
+              "id": 1495257414,
+              "url": "https://api.github.com/repos/Karmanya03/RusmuX",
+              "name": "RusmuX"
+            }
+          },
+          "base": {
+            "ref": "main",
+            "sha": "6e66f48dd53d0a76615e4c69a86abbc80af71b50",
+            "repo": {
+              "id": 1495257414,
+              "url": "https://api.github.com/repos/Karmanya03/RusmuX",
+              "name": "RusmuX"
+            }
+          }
+        }
+      },
+      "summary": "Merged pull request"
+    },
+    {
+      "type": "PullRequestEvent",
+      "created_at": "2026-12-22T10:36:54Z",
+      "repo": "Karmanya03/RusmuX",
+      "url": "https://github.com/Karmanya03/RusmuX",
+      "payload": {
+        "action": "opened",
+        "number": 8,
+        "pull_request": {
+          "url": "https://api.github.com/repos/Karmanya03/RusmuX/pulls/8",
+          "id": 5973611714,
+          "number": 8,
+          "head": {
+            "ref": "fix/release-sbom-attest",
+            "sha": "f45ed0b6d711e72190f40c137bb5e9fdcb1d3732",
+            "repo": {
+              "id": 1495257414,
+              "url": "https://api.github.com/repos/Karmanya03/RusmuX",
+              "name": "RusmuX"
+            }
+          },
+          "base": {
+            "ref": "main",
+            "sha": "6e66f48dd53d0a76615e4c69a86abbc80af71b50",
+            "repo": {
+              "id": 1495257414,
+              "url": "https://api.github.com/repos/Karmanya03/RusmuX",
+              "name": "RusmuX"
+            }
+          }
+        }
+      },
+      "summary": "Opened pull request"
+    },
+    {
+      "type": "PullRequestEvent",
+      "created_at": "2026-12-22T10:28:42Z",
+      "repo": "Karmanya03/RusmuX",
+      "url": "https://github.com/Karmanya03/RusmuX",
+      "payload": {
+        "action": "merged",
+        "number": 7,
+        "pull_request": {
+          "url": "https://api.github.com/repos/Karmanya03/RusmuX/pulls/7",
+          "id": 5973307827,
+          "number": 7,
+          "head": {
+            "ref": "fix/release-sbom",
+            "sha": "e172a2a67e0cd0c94da1c7148e652d9c4979f8d9",
+            "repo": {
+              "id": 1495257414,
+              "url": "https://api.github.com/repos/Karmanya03/RusmuX",
+              "name": "RusmuX"
+            }
+          },
+          "base": {
+            "ref": "main",
+            "sha": "478721d02011981db44f66439f1a98a6cf368683",
+            "repo": {
+              "id": 1495257414,
+              "url": "https://api.github.com/repos/Karmanya03/RusmuX",
+              "name": "RusmuX"
+            }
+          }
+        }
+      },
+      "summary": "Merged pull request"
+    },
+    {
+      "type": "PullRequestEvent",
+      "created_at": "2026-12-22T10:21:06Z",
+      "repo": "Karmanya03/RusmuX",
+      "url": "https://github.com/Karmanya03/RusmuX",
+      "payload": {
+        "action": "opened",
+        "number": 7,
+        "pull_request": {
+          "url": "https://api.github.com/repos/Karmanya03/RusmuX/pulls/7",
+          "id": 5973307827,
+          "number": 7,
+          "head": {
+            "ref": "fix/release-sbom",
+            "sha": "e172a2a67e0cd0c94da1c7148e652d9c4979f8d9",
+            "repo": {
+              "id": 1495257414,
+              "url": "https://api.github.com/repos/Karmanya03/RusmuX",
+              "name": "RusmuX"
+            }
+          },
+          "base": {
+            "ref": "main",
+            "sha": "478721d02011981db44f66439f1a98a6cf368683",
+            "repo": {
+              "id": 1495257414,
+              "url": "https://api.github.com/repos/Karmanya03/RusmuX",
+              "name": "RusmuX"
+            }
+          }
+        }
+      },
+      "summary": "Opened pull request"
+    },
+    {
+      "type": "PullRequestEvent",
+      "created_at": "2026-12-22T10:13:00Z",
+      "repo": "Karmanya03/RusmuX",
+      "url": "https://github.com/Karmanya03/RusmuX",
+      "payload": {
+        "action": "merged",
+        "number": 6,
+        "pull_request": {
+          "url": "https://api.github.com/repos/Karmanya03/RusmuX/pulls/6",
+          "id": 5972894826,
+          "number": 6,
+          "head": {
+            "ref": "release/v2.1.0",
+            "sha": "4589accbdeb1d64fd02434e181adfc0844bbff63",
+            "repo": {
+              "id": 1495257414,
+              "url": "https://api.github.com/repos/Karmanya03/RusmuX",
+              "name": "RusmuX"
+            }
+          },
+          "base": {
+            "ref": "main",
+            "sha": "f36f19de073340b83dab0570e7448427d7e53274",
+            "repo": {
+              "id": 1495257414,
+              "url": "https://api.github.com/repos/Karmanya03/RusmuX",
+              "name": "RusmuX"
+            }
+          }
+        }
+      },
+      "summary": "Merged pull request"
+    },
     {
       "type": "PullRequestEvent",
       "created_at": "2026-12-22T09:59:58Z",
@@ -595,27 +1368,17 @@
         "before": "ddf0025b9bd964831e4a11ec22c695ba4e118a86"
       },
       "summary": "Pushed changes"
-    },
-    {
-      "type": "WatchEvent",
-      "created_at": "2026-11-22T06:21:31Z",
-      "repo": "omonkeyz/xbox-emulator",
-      "url": "https://github.com/omonkeyz/xbox-emulator",
-      "payload": {
-        "action": "started"
-      },
-      "summary": "Starred repository"
     }
   ],
   "repository_selection": "stars",
   "trophies_raw": {
     "Stars": 45,
-    "Followers": 35,
+    "Followers": 36,
     "Repositories": 44,
-    "Commits": 729,
-    "Pull requests": 11,
+    "Commits": 743,
+    "Pull requests": 18,
     "Issues": 0,
-    "Languages": 16
+    "Languages": 17
   },
   "achievements": [
     {
@@ -636,12 +1399,12 @@
   ],
   "contributions": {
     "created_at": "2019-09-01T15:22:11Z",
-    "last_year": 671,
-    "last_year_heading": "671 contributions in the last year",
+    "last_year": 693,
+    "last_year_heading": "693 contributions in the last year",
     "last_year_days": {
       "from": "2025-12-21",
-      "counts": "0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,2,29,8,5,0,0,0,0,0,0,0,0,0,0,2,0,0,0,0,0,0,0,0,0,0,0,0,0,1,22,2,5,39,2,20,0,0,3,2,3,4,0,0,4,2,0,2,1,16,17,6,30,19,21,18,11,6,8,0,0,0,4,0,0,1,4,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,6,4,0,0,9,0,1,0,0,11,2,0,10,10,4,11,8,0,6,1,3,0,0,4,0,1,3,8,6,5,2,0,0,7,9,0,3,0,5,2,21,29,0,4,0,1,0,1,1,0,0,21,7,0,0,0,5,0,0,4,0,0,0,0,2,7,0,3,0,0,0,0,1,0,0,0,2,0,1,0,0,1,0,0,0,0,0,0,0,0,0,0,0,1,0,2,4,0,0,4,3,0,0,2,2,5,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,9,0,3,0,0,0,2,0,0,0,0,0,4,2,2,2,0,0,0,0,0,3,1,5,2,6,2,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,2,0,0,0,4,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,15,0,0,0,0,3,7,0,0,0,0,0,0,0,3",
-      "levels": "0000000000000000000000000001421000000000010000000000000131141300111100110113314333212000100110000000000000000000000001100201002102212201110010112111001201011340101011003100010010000110100001000101001000000000001011001100111000000000000000000000000002010001000001111000001111110000000000000000000000000010001000000000000000000000000000000000000000000000200001100000001"
+      "counts": "0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,2,29,8,5,0,0,0,0,0,0,0,0,0,0,2,0,0,0,0,0,0,0,0,0,0,0,0,0,1,22,2,5,39,2,20,0,0,3,2,3,4,0,0,4,2,0,2,1,16,17,6,30,19,21,18,11,6,8,0,0,0,4,0,0,1,4,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,6,4,0,0,9,0,1,0,0,11,2,0,10,10,4,11,8,0,6,1,3,0,0,4,0,1,3,8,6,5,2,0,0,7,9,0,3,0,5,2,21,29,0,4,0,1,0,1,1,0,0,21,7,0,0,0,5,0,0,4,0,0,0,0,2,7,0,3,0,0,0,0,1,0,0,0,2,0,1,0,0,1,0,0,0,0,0,0,0,0,0,0,0,1,0,2,4,0,0,4,3,0,0,2,2,5,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,9,0,3,0,0,0,2,0,0,0,0,0,4,2,2,2,0,0,0,0,0,3,1,5,2,6,2,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,2,0,0,0,4,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,15,0,0,0,0,3,7,0,0,0,0,0,0,0,25",
+      "levels": "0000000000000000000000000001421000000000010000000000000131141300111100110113314333212000100110000000000000000000000001100201002102212201110010112111001201011340101011003100010010000110100001000101001000000000001011001100111000000000000000000000000002010001000001111000001111110000000000000000000000000010001000000000000000000000000000000000000000000000200001100000004"
     },
     "years": [
       {
@@ -688,11 +1451,11 @@
       },
       {
         "year": 2026,
-        "total": 671,
-        "counts": "0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,2,29,8,5,0,0,0,0,0,0,0,0,0,0,2,0,0,0,0,0,0,0,0,0,0,0,0,0,1,22,2,5,39,2,20,0,0,3,2,3,4,0,0,4,2,0,2,1,16,17,6,30,19,21,18,11,6,8,0,0,0,4,0,0,1,4,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,6,4,0,0,9,0,1,0,0,11,2,0,10,10,4,11,8,0,6,1,3,0,0,4,0,1,3,8,6,5,2,0,0,7,9,0,3,0,5,2,21,29,0,4,0,1,0,1,1,0,0,21,7,0,0,0,5,0,0,4,0,0,0,0,2,7,0,3,0,0,0,0,1,0,0,0,2,0,1,0,0,1,0,0,0,0,0,0,0,0,0,0,0,1,0,2,4,0,0,4,3,0,0,2,2,5,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,9,0,3,0,0,0,2,0,0,0,0,0,4,2,2,2,0,0,0,0,0,3,1,5,2,6,2,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,2,0,0,0,4,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,15,0,0,0,0,3,7,0,0,0,0,0,0,0,3,0,0,0,0,0,0,0,0,0",
-        "levels": "00000000000000001421000000000010000000000000131141300111100110113314333212000100110000000000000000000000001100201002102212201110010112111001201011340101011003100010010000110100001000101001000000000001011001100111000000000000000000000000002010001000001111000001111110000000000000000000000000010001000000000000000000000000000000000000000000000200001100000001000000000"
+        "total": 693,
+        "counts": "0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,2,29,8,5,0,0,0,0,0,0,0,0,0,0,2,0,0,0,0,0,0,0,0,0,0,0,0,0,1,22,2,5,39,2,20,0,0,3,2,3,4,0,0,4,2,0,2,1,16,17,6,30,19,21,18,11,6,8,0,0,0,4,0,0,1,4,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,6,4,0,0,9,0,1,0,0,11,2,0,10,10,4,11,8,0,6,1,3,0,0,4,0,1,3,8,6,5,2,0,0,7,9,0,3,0,5,2,21,29,0,4,0,1,0,1,1,0,0,21,7,0,0,0,5,0,0,4,0,0,0,0,2,7,0,3,0,0,0,0,1,0,0,0,2,0,1,0,0,1,0,0,0,0,0,0,0,0,0,0,0,1,0,2,4,0,0,4,3,0,0,2,2,5,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,9,0,3,0,0,0,2,0,0,0,0,0,4,2,2,2,0,0,0,0,0,3,1,5,2,6,2,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,2,0,0,0,4,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,15,0,0,0,0,3,7,0,0,0,0,0,0,0,25,0,0,0,0,0,0,0,0,0",
+        "levels": "00000000000000001421000000000010000000000000131141300111100110113314333212000100110000000000000000000000001100201002102212201110010112111001201011340101011003100010010000110100001000101001000000000001011001100111000000000000000000000000002010001000001111000001111110000000000000000000000000010001000000000000000000000000000000000000000000000200001100000004000000000"
       }
     ],
-    "updated_at": "2026-12-22T10:09Z"
+    "updated_at": "2026-12-22T15:46Z"
   }
 }
