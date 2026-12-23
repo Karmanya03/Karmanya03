@@ -194,11 +194,11 @@
   <a xlink:href="https://github.com/Karmanya03/RusmuX" target="_blank" rel="noopener noreferrer">
   <text x="99" y="575" class="serif white">RusmuX</text>
   </a>
-  <text x="63" y="608" class="small soft"></text>
+  <text x="63" y="608" class="small soft"><tspan x="63" dy="0">A Rust terminal with a window, a shell, and absolutely</tspan><tspan x="63" dy="22">no interest in being a shell script.</tspan></text>
   <path d="M63 647H571" class="rule"/>
   <text x="63" y="676" class="micro gold">RUST</text>
   <text x="571" y="676" text-anchor="end" class="micro white">✳ 0   ⑂ 0</text>
-  <text x="571" y="700" text-anchor="end" class="micro soft">PUSHED 22 DEC</text>
+  <text x="571" y="700" text-anchor="end" class="micro soft">PUSHED 23 DEC</text>
 
   <path d="M607 546H1147V715H607Z" fill="#101011" stroke="#3b3630" stroke-width="1" class="card-edge"/>
   <defs>
