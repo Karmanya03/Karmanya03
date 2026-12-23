@@ -3,13 +3,13 @@
   "name": "Karmanya Ravindra",
   "bio": "|| Offensive Security • Red Teaming • Security Engineering • Game Developement ||",
   "created_at": "2019-09-01T15:22:11Z",
-  "generated_at": "2026-12-23T14:59Z",
+  "generated_at": "2026-12-23T20:30Z",
   "totals": {
     "repos": 44,
     "stars": 45,
     "forks": 3,
     "followers": 36,
-    "following": 34,
+    "following": 35,
     "commits": 748,
     "prs": 18,
     "issues": 0,
@@ -92,6 +92,17 @@
     ]
   ],
   "language_cache": {
+    "Karmanya03/RusmuX": {
+      "pushed_at": "2026-12-23T13:22:00Z",
+      "languages": {
+        "Rust": 486410,
+        "Shell": 24488,
+        "PowerShell": 13762,
+        "Python": 2526,
+        "Inno Setup": 1019,
+        "WGSL": 985
+      }
+    },
     "Karmanya03/Overthrone": {
       "pushed_at": "2026-10-23T04:38:59Z",
       "languages": {
@@ -355,19 +366,8 @@
         "CSS": 256
       }
     },
-    "Karmanya03/RusmuX": {
-      "pushed_at": "2026-12-23T13:22:00Z",
-      "languages": {
-        "Rust": 486410,
-        "Shell": 24488,
-        "PowerShell": 13762,
-        "Python": 2526,
-        "Inno Setup": 1019,
-        "WGSL": 985
-      }
-    },
     "Karmanya03/Karmanya03": {
-      "pushed_at": "2026-12-23T09:56:18Z",
+      "pushed_at": "2026-12-23T14:59:18Z",
       "languages": {
         "Python": 84783
       }
@@ -442,6 +442,79 @@
     }
   ],
   "activity": [
+    {
+      "type": "CreateEvent",
+      "created_at": "2026-12-22T12:42:39Z",
+      "repo": "Karmanya03/RusmuX",
+      "url": "https://github.com/Karmanya03/RusmuX",
+      "payload": {
+        "ref": "feat/workspace-cwd-restore",
+        "ref_type": "branch",
+        "full_ref": "refs/heads/feat/workspace-cwd-restore",
+        "master_branch": "main",
+        "description": "A Rust terminal with a window, a shell, and absolutely no interest in being a shell script.",
+        "pusher_type": "user"
+      },
+      "summary": "Created branch"
+    },
+    {
+      "type": "CreateEvent",
+      "created_at": "2026-12-22T11:37:20Z",
+      "repo": "Karmanya03/RusmuX",
+      "url": "https://github.com/Karmanya03/RusmuX",
+      "payload": {
+        "ref": "feat/render-profiling",
+        "ref_type": "branch",
+        "full_ref": "refs/heads/feat/render-profiling",
+        "master_branch": "main",
+        "description": "A Rust terminal with a window, a shell, and absolutely no interest in being a shell script.",
+        "pusher_type": "user"
+      },
+      "summary": "Created branch"
+    },
+    {
+      "type": "PushEvent",
+      "created_at": "2026-12-22T11:34:35Z",
+      "repo": "Karmanya03/RusmuX",
+      "url": "https://github.com/Karmanya03/RusmuX",
+      "payload": {
+        "repository_id": 1495257414,
+        "push_id": 55951206619,
+        "ref": "refs/heads/main",
+        "head": "649493acd9ee2cfd643af7e71449c8b8ad7a0890",
+        "before": "b61694f335e6b68a176b0eed828c71433509b5f9"
+      },
+      "summary": "Pushed changes"
+    },
+    {
+      "type": "PushEvent",
+      "created_at": "2026-12-22T11:40:16Z",
+      "repo": "Karmanya03/RusmuX",
+      "url": "https://github.com/Karmanya03/RusmuX",
+      "payload": {
+        "repository_id": 1495257414,
+        "push_id": 55952098440,
+        "ref": "refs/heads/feat/render-profiling",
+        "head": "3d5578db4c2471085ffef1de0ac8a924ebd20efb",
+        "before": "5c5d028808657236a1999933d8d01752e728a112"
+      },
+      "summary": "Pushed changes"
+    },
+    {
+      "type": "CreateEvent",
+      "created_at": "2026-12-22T11:26:45Z",
+      "repo": "Karmanya03/RusmuX",
+      "url": "https://github.com/Karmanya03/RusmuX",
+      "payload": {
+        "ref": "feat/vt-compatibility-conformance",
+        "ref_type": "branch",
+        "full_ref": "refs/heads/feat/vt-compatibility-conformance",
+        "master_branch": "main",
+        "description": "A Rust terminal with a window, a shell, and absolutely no interest in being a shell script.",
+        "pusher_type": "user"
+      },
+      "summary": "Created branch"
+    },
     {
       "type": "PushEvent",
       "created_at": "2026-12-22T10:45:20Z",
@@ -1217,156 +1290,6 @@
         }
       },
       "summary": "Opened pull request"
-    },
-    {
-      "type": "PullRequestEvent",
-      "created_at": "2026-12-22T10:28:42Z",
-      "repo": "Karmanya03/RusmuX",
-      "url": "https://github.com/Karmanya03/RusmuX",
-      "payload": {
-        "action": "merged",
-        "number": 7,
-        "pull_request": {
-          "url": "https://api.github.com/repos/Karmanya03/RusmuX/pulls/7",
-          "id": 5973307827,
-          "number": 7,
-          "head": {
-            "ref": "fix/release-sbom",
-            "sha": "e172a2a67e0cd0c94da1c7148e652d9c4979f8d9",
-            "repo": {
-              "id": 1495257414,
-              "url": "https://api.github.com/repos/Karmanya03/RusmuX",
-              "name": "RusmuX"
-            }
-          },
-          "base": {
-            "ref": "main",
-            "sha": "478721d02011981db44f66439f1a98a6cf368683",
-            "repo": {
-              "id": 1495257414,
-              "url": "https://api.github.com/repos/Karmanya03/RusmuX",
-              "name": "RusmuX"
-            }
-          }
-        }
-      },
-      "summary": "Merged pull request"
-    },
-    {
-      "type": "PullRequestEvent",
-      "created_at": "2026-12-22T10:21:06Z",
-      "repo": "Karmanya03/RusmuX",
-      "url": "https://github.com/Karmanya03/RusmuX",
-      "payload": {
-        "action": "opened",
-        "number": 7,
-        "pull_request": {
-          "url": "https://api.github.com/repos/Karmanya03/RusmuX/pulls/7",
-          "id": 5973307827,
-          "number": 7,
-          "head": {
-            "ref": "fix/release-sbom",
-            "sha": "e172a2a67e0cd0c94da1c7148e652d9c4979f8d9",
-            "repo": {
-              "id": 1495257414,
-              "url": "https://api.github.com/repos/Karmanya03/RusmuX",
-              "name": "RusmuX"
-            }
-          },
-          "base": {
-            "ref": "main",
-            "sha": "478721d02011981db44f66439f1a98a6cf368683",
-            "repo": {
-              "id": 1495257414,
-              "url": "https://api.github.com/repos/Karmanya03/RusmuX",
-              "name": "RusmuX"
-            }
-          }
-        }
-      },
-      "summary": "Opened pull request"
-    },
-    {
-      "type": "PullRequestEvent",
-      "created_at": "2026-12-22T10:13:00Z",
-      "repo": "Karmanya03/RusmuX",
-      "url": "https://github.com/Karmanya03/RusmuX",
-      "payload": {
-        "action": "merged",
-        "number": 6,
-        "pull_request": {
-          "url": "https://api.github.com/repos/Karmanya03/RusmuX/pulls/6",
-          "id": 5972894826,
-          "number": 6,
-          "head": {
-            "ref": "release/v2.1.0",
-            "sha": "4589accbdeb1d64fd02434e181adfc0844bbff63",
-            "repo": {
-              "id": 1495257414,
-              "url": "https://api.github.com/repos/Karmanya03/RusmuX",
-              "name": "RusmuX"
-            }
-          },
-          "base": {
-            "ref": "main",
-            "sha": "f36f19de073340b83dab0570e7448427d7e53274",
-            "repo": {
-              "id": 1495257414,
-              "url": "https://api.github.com/repos/Karmanya03/RusmuX",
-              "name": "RusmuX"
-            }
-          }
-        }
-      },
-      "summary": "Merged pull request"
-    },
-    {
-      "type": "PullRequestEvent",
-      "created_at": "2026-12-22T09:59:58Z",
-      "repo": "Karmanya03/RusmuX",
-      "url": "https://github.com/Karmanya03/RusmuX",
-      "payload": {
-        "action": "opened",
-        "number": 6,
-        "pull_request": {
-          "url": "https://api.github.com/repos/Karmanya03/RusmuX/pulls/6",
-          "id": 5972894826,
-          "number": 6,
-          "head": {
-            "ref": "release/v2.1.0",
-            "sha": "4589accbdeb1d64fd02434e181adfc0844bbff63",
-            "repo": {
-              "id": 1495257414,
-              "url": "https://api.github.com/repos/Karmanya03/RusmuX",
-              "name": "RusmuX"
-            }
-          },
-          "base": {
-            "ref": "main",
-            "sha": "f36f19de073340b83dab0570e7448427d7e53274",
-            "repo": {
-              "id": 1495257414,
-              "url": "https://api.github.com/repos/Karmanya03/RusmuX",
-              "name": "RusmuX"
-            }
-          }
-        }
-      },
-      "summary": "Opened pull request"
-    },
-    {
-      "type": "PushEvent",
-      "created_at": "2026-12-14T14:55:19Z",
-      "repo": "Karmanya03/RusmuX",
-      "url": "https://github.com/Karmanya03/RusmuX",
-      "payload": {
-        "repository_id": 1495257414,
-        "push_id": 54660444410,
-        "ref": "refs/heads/main",
-        "head": "b9c87015f91f2da23d49bd265d74fb1c55d8bf25",
-        "before": "7b7fb7d7e43aa2681ef4f949ddddc137c593a704"
-      },
-      "summary": "Pushed changes"
     }
   ],
   "repository_selection": "stars",
@@ -1455,6 +1378,6 @@
         "levels": "00000000000000001421000000000010000000000000131141300111100110113314333212000100110000000000000000000000001100201002102212201110010112111001201011340101011003100010010000110100001000101001000000000001011001100111000000000000000000000000002010001000001111000001111110000000000000000000000000010001000000000000000000000000000000000000000000000200001100000004100000000"
       }
     ],
-    "updated_at": "2026-12-23T14:59Z"
+    "updated_at": "2026-12-23T20:30Z"
   }
 }
