@@ -3,7 +3,7 @@
   "name": "Karmanya Ravindra",
   "bio": "|| Offensive Security • Red Teaming • Security Engineering • Game Developement ||",
   "created_at": "2019-09-01T15:22:11Z",
-  "generated_at": "2026-12-25T05:56Z",
+  "generated_at": "2026-12-25T10:27Z",
   "totals": {
     "repos": 44,
     "stars": 45,
@@ -367,7 +367,7 @@
       }
     },
     "Karmanya03/Karmanya03": {
-      "pushed_at": "2026-12-25T00:10:00Z",
+      "pushed_at": "2026-12-25T05:56:05Z",
       "languages": {
         "Python": 84783
       }
@@ -442,6 +442,20 @@
     }
   ],
   "activity": [
+    {
+      "type": "PushEvent",
+      "created_at": "2026-12-24T09:57:55Z",
+      "repo": "Karmanya03/RusmuX",
+      "url": "https://github.com/Karmanya03/RusmuX",
+      "payload": {
+        "repository_id": 1495257414,
+        "push_id": 56385322592,
+        "ref": "refs/heads/main",
+        "head": "44a8d98bca8bf9592b5dd5f328faadc64fac254f",
+        "before": "c3bcd7919b7111f29f9ce6d4e372aee48980814f"
+      },
+      "summary": "Pushed changes"
+    },
     {
       "type": "PushEvent",
       "created_at": "2026-12-24T10:39:27Z",
@@ -1176,40 +1190,6 @@
         }
       },
       "summary": "Merged pull request"
-    },
-    {
-      "type": "PullRequestEvent",
-      "created_at": "2026-12-22T11:37:22Z",
-      "repo": "Karmanya03/RusmuX",
-      "url": "https://github.com/Karmanya03/RusmuX",
-      "payload": {
-        "action": "opened",
-        "number": 10,
-        "pull_request": {
-          "url": "https://api.github.com/repos/Karmanya03/RusmuX/pulls/10",
-          "id": 5974782511,
-          "number": 10,
-          "head": {
-            "ref": "feat/render-profiling",
-            "sha": "3d5578db4c2471085ffef1de0ac8a924ebd20efb",
-            "repo": {
-              "id": 1495257414,
-              "url": "https://api.github.com/repos/Karmanya03/RusmuX",
-              "name": "RusmuX"
-            }
-          },
-          "base": {
-            "ref": "main",
-            "sha": "649493acd9ee2cfd643af7e71449c8b8ad7a0890",
-            "repo": {
-              "id": 1495257414,
-              "url": "https://api.github.com/repos/Karmanya03/RusmuX",
-              "name": "RusmuX"
-            }
-          }
-        }
-      },
-      "summary": "Opened pull request"
     }
   ],
   "repository_selection": "stars",
@@ -1298,6 +1278,6 @@
         "levels": "00000000000000001421000000000010000000000000131141300111100110113314333212000100110000000000000000000000001100201002102212201110010112111001201011340101011003100010010000110100001000101001000000000001011001100111000000000000000000000000002010001000001111000001111110000000000000000000000000010001000000000000000000000000000000000000000000000200001100000004110000000"
       }
     ],
-    "updated_at": "2026-12-25T05:56Z"
+    "updated_at": "2026-12-25T10:27Z"
   }
 }
