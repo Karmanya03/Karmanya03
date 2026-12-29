@@ -3,7 +3,7 @@
   "name": "Karmanya Ravindra",
   "bio": "|| Offensive Security • Red Teaming • Security Engineering • Game Developement ||",
   "created_at": "2019-09-01T15:22:11Z",
-  "generated_at": "2026-12-29T16:50Z",
+  "generated_at": "2026-12-29T22:29Z",
   "totals": {
     "repos": 44,
     "stars": 45,
@@ -123,6 +123,16 @@
         "JavaScript": 40535,
         "PowerShell": 8522,
         "Shell": 7689
+      }
+    },
+    "Karmanya03/Cinder": {
+      "pushed_at": "2026-12-29T16:36:51Z",
+      "languages": {
+        "Rust": 497106,
+        "PowerShell": 6052,
+        "Java": 5046,
+        "Swift": 4766,
+        "Shell": 1825
       }
     },
     "Karmanya03/Grym": {
@@ -356,18 +366,8 @@
         "CSS": 256
       }
     },
-    "Karmanya03/Cinder": {
-      "pushed_at": "2026-12-29T16:36:51Z",
-      "languages": {
-        "Rust": 497106,
-        "PowerShell": 6052,
-        "Java": 5046,
-        "Swift": 4766,
-        "Shell": 1825
-      }
-    },
     "Karmanya03/Karmanya03": {
-      "pushed_at": "2026-12-29T10:55:26Z",
+      "pushed_at": "2026-12-29T16:50:45Z",
       "languages": {
         "Python": 84783
       }
@@ -442,6 +442,48 @@
     }
   ],
   "activity": [
+    {
+      "type": "PushEvent",
+      "created_at": "2026-12-28T13:35:52Z",
+      "repo": "Karmanya03/RusmuX",
+      "url": "https://github.com/Karmanya03/RusmuX",
+      "payload": {
+        "repository_id": 1495257414,
+        "push_id": 57145922122,
+        "ref": "refs/heads/main",
+        "head": "1be3e06ef4066d4f3ca08063a0f062b80a304a24",
+        "before": "8af27606950950588b73278fd563276171e028ec"
+      },
+      "summary": "Pushed changes"
+    },
+    {
+      "type": "PushEvent",
+      "created_at": "2026-12-28T13:04:42Z",
+      "repo": "Karmanya03/RusmuX",
+      "url": "https://github.com/Karmanya03/RusmuX",
+      "payload": {
+        "repository_id": 1495257414,
+        "push_id": 57141057413,
+        "ref": "refs/heads/main",
+        "head": "8af27606950950588b73278fd563276171e028ec",
+        "before": "0f63419de5d182f0844e50143577c526c62feb5d"
+      },
+      "summary": "Pushed changes"
+    },
+    {
+      "type": "PushEvent",
+      "created_at": "2026-12-28T11:30:56Z",
+      "repo": "Karmanya03/RusmuX",
+      "url": "https://github.com/Karmanya03/RusmuX",
+      "payload": {
+        "repository_id": 1495257414,
+        "push_id": 57126973691,
+        "ref": "refs/heads/main",
+        "head": "0f63419de5d182f0844e50143577c526c62feb5d",
+        "before": "57e03adfde6644193eedb8f993b291ac72e60357"
+      },
+      "summary": "Pushed changes"
+    },
     {
       "type": "ReleaseEvent",
       "created_at": "2026-12-29T16:34:51Z",
@@ -1128,108 +1170,6 @@
         "action": "created"
       },
       "summary": "PullRequestReview"
-    },
-    {
-      "type": "PullRequestEvent",
-      "created_at": "2026-12-22T13:22:10Z",
-      "repo": "Karmanya03/RusmuX",
-      "url": "https://github.com/Karmanya03/RusmuX",
-      "payload": {
-        "action": "opened",
-        "number": 13,
-        "pull_request": {
-          "url": "https://api.github.com/repos/Karmanya03/RusmuX/pulls/13",
-          "id": 5976872669,
-          "number": 13,
-          "head": {
-            "ref": "feat/focus-reporting",
-            "sha": "1c044fae153510442623d2aeb24b194ff9898bd8",
-            "repo": {
-              "id": 1495257414,
-              "url": "https://api.github.com/repos/Karmanya03/RusmuX",
-              "name": "RusmuX"
-            }
-          },
-          "base": {
-            "ref": "main",
-            "sha": "edbf740ea3b3df9d1be89157c4dc398cfb7c1415",
-            "repo": {
-              "id": 1495257414,
-              "url": "https://api.github.com/repos/Karmanya03/RusmuX",
-              "name": "RusmuX"
-            }
-          }
-        }
-      },
-      "summary": "Opened pull request"
-    },
-    {
-      "type": "PullRequestEvent",
-      "created_at": "2026-12-22T12:54:09Z",
-      "repo": "Karmanya03/RusmuX",
-      "url": "https://github.com/Karmanya03/RusmuX",
-      "payload": {
-        "action": "opened",
-        "number": 12,
-        "pull_request": {
-          "url": "https://api.github.com/repos/Karmanya03/RusmuX/pulls/12",
-          "id": 5976306732,
-          "number": 12,
-          "head": {
-            "ref": "docs/v2.2-release-readme",
-            "sha": "a6467241320db809b3d70dd73e135f038e3708ce",
-            "repo": {
-              "id": 1495257414,
-              "url": "https://api.github.com/repos/Karmanya03/RusmuX",
-              "name": "RusmuX"
-            }
-          },
-          "base": {
-            "ref": "main",
-            "sha": "edbf740ea3b3df9d1be89157c4dc398cfb7c1415",
-            "repo": {
-              "id": 1495257414,
-              "url": "https://api.github.com/repos/Karmanya03/RusmuX",
-              "name": "RusmuX"
-            }
-          }
-        }
-      },
-      "summary": "Opened pull request"
-    },
-    {
-      "type": "PullRequestEvent",
-      "created_at": "2026-12-22T12:53:25Z",
-      "repo": "Karmanya03/RusmuX",
-      "url": "https://github.com/Karmanya03/RusmuX",
-      "payload": {
-        "action": "merged",
-        "number": 11,
-        "pull_request": {
-          "url": "https://api.github.com/repos/Karmanya03/RusmuX/pulls/11",
-          "id": 5976076755,
-          "number": 11,
-          "head": {
-            "ref": "feat/workspace-cwd-restore",
-            "sha": "01a5428e3fd73b005d77ff6fc24b166ed072c1dd",
-            "repo": {
-              "id": 1495257414,
-              "url": "https://api.github.com/repos/Karmanya03/RusmuX",
-              "name": "RusmuX"
-            }
-          },
-          "base": {
-            "ref": "main",
-            "sha": "7ecd56ba51207c983c11a121b3932d0ea63657df",
-            "repo": {
-              "id": 1495257414,
-              "url": "https://api.github.com/repos/Karmanya03/RusmuX",
-              "name": "RusmuX"
-            }
-          }
-        }
-      },
-      "summary": "Merged pull request"
     }
   ],
   "repository_selection": "stars",
@@ -1318,6 +1258,6 @@
         "levels": "00000000000000001421000000000010000000000000131141300111100110113314333212000100110000000000000000000000001100201002102212201110010112111001201011340101011003100010010000110100001000101001000000000001011001100111000000000000000000000000002010001000001111000001111110000000000000000000000000010001000000000000000000000000000000000000000000000200001100000004110011000"
       }
     ],
-    "updated_at": "2026-12-29T16:50Z"
+    "updated_at": "2026-12-29T22:29Z"
   }
 }
