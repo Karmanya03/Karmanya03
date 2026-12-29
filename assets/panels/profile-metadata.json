@@ -3,7 +3,7 @@
   "name": "Karmanya Ravindra",
   "bio": "|| Offensive Security • Red Teaming • Security Engineering • Game Developement ||",
   "created_at": "2019-09-01T15:22:11Z",
-  "generated_at": "2026-12-29T10:55Z",
+  "generated_at": "2026-12-29T16:50Z",
   "totals": {
     "repos": 44,
     "stars": 45,
@@ -123,16 +123,6 @@
         "JavaScript": 40535,
         "PowerShell": 8522,
         "Shell": 7689
-      }
-    },
-    "Karmanya03/Cinder": {
-      "pushed_at": "2026-10-19T08:33:37Z",
-      "languages": {
-        "Rust": 497106,
-        "PowerShell": 6052,
-        "Java": 5046,
-        "Swift": 4766,
-        "Shell": 1825
       }
     },
     "Karmanya03/Grym": {
@@ -366,8 +356,18 @@
         "CSS": 256
       }
     },
+    "Karmanya03/Cinder": {
+      "pushed_at": "2026-12-29T16:36:51Z",
+      "languages": {
+        "Rust": 497106,
+        "PowerShell": 6052,
+        "Java": 5046,
+        "Swift": 4766,
+        "Shell": 1825
+      }
+    },
     "Karmanya03/Karmanya03": {
-      "pushed_at": "2026-12-29T08:51:56Z",
+      "pushed_at": "2026-12-29T10:55:26Z",
       "languages": {
         "Python": 84783
       }
@@ -419,6 +419,17 @@
       "date_label": "PUSHED"
     },
     {
+      "name": "Cinder",
+      "full_name": "Karmanya03/Cinder",
+      "description": "",
+      "url": "https://github.com/Karmanya03/Cinder",
+      "stars": 0,
+      "forks": 0,
+      "language": "Rust",
+      "pushed_at": "2026-12-29T16:36:51Z",
+      "date_label": "PUSHED"
+    },
+    {
       "name": "RusmuX",
       "full_name": "Karmanya03/RusmuX",
       "description": "A Rust terminal with a window, a shell, and absolutely no interest in being a shell script.",
@@ -428,20 +439,117 @@
       "language": "Rust",
       "pushed_at": "2026-12-28T13:38:01Z",
       "date_label": "PUSHED"
-    },
-    {
-      "name": "Cinder",
-      "full_name": "Karmanya03/Cinder",
-      "description": "",
-      "url": "https://github.com/Karmanya03/Cinder",
-      "stars": 0,
-      "forks": 0,
-      "language": "Rust",
-      "pushed_at": "2026-10-19T08:33:37Z",
-      "date_label": "PUSHED"
     }
   ],
   "activity": [
+    {
+      "type": "ReleaseEvent",
+      "created_at": "2026-12-29T16:34:51Z",
+      "repo": "Karmanya03/Cinder",
+      "url": "https://github.com/Karmanya03/Cinder",
+      "payload": {
+        "action": "published",
+        "release": {
+          "url": "https://api.github.com/repos/Karmanya03/Cinder/releases/502686645",
+          "assets_url": "https://api.github.com/repos/Karmanya03/Cinder/releases/502686645/assets",
+          "upload_url": "https://uploads.github.com/repos/Karmanya03/Cinder/releases/502686645/assets{?name,label}",
+          "html_url": "https://github.com/Karmanya03/Cinder/releases/tag/v2.0.1",
+          "id": 502686645,
+          "author": {
+            "login": "Karmanya03",
+            "id": 54773581,
+            "node_id": "MDQ6VXNlcjU0NzczNTgx",
+            "avatar_url": "https://avatars.githubusercontent.com/u/54773581?v=4",
+            "gravatar_id": "",
+            "url": "https://api.github.com/users/Karmanya03",
+            "html_url": "https://github.com/Karmanya03",
+            "followers_url": "https://api.github.com/users/Karmanya03/followers",
+            "following_url": "https://api.github.com/users/Karmanya03/following{/other_user}",
+            "gists_url": "https://api.github.com/users/Karmanya03/gists{/gist_id}",
+            "starred_url": "https://api.github.com/users/Karmanya03/starred{/owner}{/repo}",
+            "subscriptions_url": "https://api.github.com/users/Karmanya03/subscriptions",
+            "organizations_url": "https://api.github.com/users/Karmanya03/orgs",
+            "repos_url": "https://api.github.com/users/Karmanya03/repos",
+            "events_url": "https://api.github.com/users/Karmanya03/events{/privacy}",
+            "received_events_url": "https://api.github.com/users/Karmanya03/received_events",
+            "type": "User",
+            "user_view_type": "public",
+            "site_admin": false
+          },
+          "node_id": "RE_kwDOVPQ7Es4d9mO1",
+          "tag_name": "v2.0.1",
+          "target_commitish": "main",
+          "name": "Cinder 2.0.1",
+          "draft": false,
+          "immutable": false,
+          "prerelease": false,
+          "created_at": "2026-12-29T16:34:40Z",
+          "updated_at": "2026-12-29T16:34:51Z",
+          "published_at": "2026-12-29T16:34:51Z",
+          "assets": [],
+          "tarball_url": "https://api.github.com/repos/Karmanya03/Cinder/tarball/v2.0.1",
+          "zipball_url": "https://api.github.com/repos/Karmanya03/Cinder/zipball/v2.0.1",
+          "body": "**Full Changelog**: https://github.com/Karmanya03/Cinder/compare/v2.0.0...v2.0.1",
+          "short_description_html": "<p><strong>Full Changelog</strong>: <a class=\"commit-link\" href=\"https://github.com/Karmanya03/Cinder/compare/v2.0.0...v2.0.1\"><tt>v2.0.0...v2.0.1</tt></a></p>",
+          "is_short_description_html_truncated": false
+        }
+      },
+      "summary": "Published release"
+    },
+    {
+      "type": "ReleaseEvent",
+      "created_at": "2026-12-29T16:13:56Z",
+      "repo": "Karmanya03/Cinder",
+      "url": "https://github.com/Karmanya03/Cinder",
+      "payload": {
+        "action": "published",
+        "release": {
+          "url": "https://api.github.com/repos/Karmanya03/Cinder/releases/502658626",
+          "assets_url": "https://api.github.com/repos/Karmanya03/Cinder/releases/502658626/assets",
+          "upload_url": "https://uploads.github.com/repos/Karmanya03/Cinder/releases/502658626/assets{?name,label}",
+          "html_url": "https://github.com/Karmanya03/Cinder/releases/tag/v2.0.0",
+          "id": 502658626,
+          "author": {
+            "login": "Karmanya03",
+            "id": 54773581,
+            "node_id": "MDQ6VXNlcjU0NzczNTgx",
+            "avatar_url": "https://avatars.githubusercontent.com/u/54773581?v=4",
+            "gravatar_id": "",
+            "url": "https://api.github.com/users/Karmanya03",
+            "html_url": "https://github.com/Karmanya03",
+            "followers_url": "https://api.github.com/users/Karmanya03/followers",
+            "following_url": "https://api.github.com/users/Karmanya03/following{/other_user}",
+            "gists_url": "https://api.github.com/users/Karmanya03/gists{/gist_id}",
+            "starred_url": "https://api.github.com/users/Karmanya03/starred{/owner}{/repo}",
+            "subscriptions_url": "https://api.github.com/users/Karmanya03/subscriptions",
+            "organizations_url": "https://api.github.com/users/Karmanya03/orgs",
+            "repos_url": "https://api.github.com/users/Karmanya03/repos",
+            "events_url": "https://api.github.com/users/Karmanya03/events{/privacy}",
+            "received_events_url": "https://api.github.com/users/Karmanya03/received_events",
+            "type": "User",
+            "user_view_type": "public",
+            "site_admin": false
+          },
+          "node_id": "RE_kwDOVPQ7Es4d9fZC",
+          "tag_name": "v2.0.0",
+          "target_commitish": "main",
+          "name": "Cinder v2.0.0",
+          "draft": false,
+          "immutable": false,
+          "prerelease": false,
+          "created_at": "2026-12-29T16:13:36Z",
+          "updated_at": "2026-12-29T16:13:56Z",
+          "published_at": "2026-12-29T16:13:56Z",
+          "assets": [],
+          "tarball_url": "https://api.github.com/repos/Karmanya03/Cinder/tarball/v2.0.0",
+          "zipball_url": "https://api.github.com/repos/Karmanya03/Cinder/zipball/v2.0.0",
+          "body": "## Cinder 2.0.0\n\n### Reliability and sharing\n- Reed-Solomon recovery records (`--recovery-record`) in a `.crec` sidecar plus `cinder repair`.\n- Self-extracting executables via `cinder sfx <archive> --output <file>`.\n\n### Security and workflows\n- OS-keychain passphrase storage (`cinder passwd`, `CINDER_KEYCHAIN_ENTRY`) for Windows DPAPI, macOS Keychain, and Linux Secret Service.\n- External malware scanner hook (`--scanner`, `CINDER_SCANNER`).\n- Backup jobs with full/delta snapshots, `keep_last`/`keep_days` retention, GUI Backup dialog, and `cinder backup-schedule`.\n\n### Localization, integration, benchmarks\n- Gettext `.po` localization (`locales/en.po`, `es.po`, `de.po`).\n- macOS Finder Quick Actions and Linux Nautilus/Dolphin menus.\n- Reproducible Cinder vs 7-Zip vs WinRAR comparison suite under `benchmarks/`.\n\nRelease binaries are built and attested by the Release workflow for this tag.",
+          "short_description_html": "<h2>Cinder 2.0.0</h2>\n<h3>Reliability and sharing</h3>\n<ul>\n<li>Reed-Solomon recovery records (<code>--recovery-record</code>) in a <code>.crec</code> sidecar plus <code>cinder repair</code>.</li>\n<li>Self-extracting executables via <code>cinder sfx &lt;archive&gt; --output &lt;file&gt;</code>.</li>\n</ul>\n<h3>S…</h3>",
+          "is_short_description_html_truncated": true
+        }
+      },
+      "summary": "Published release"
+    },
     {
       "type": "PushEvent",
       "created_at": "2026-12-26T22:12:57Z",
@@ -1122,54 +1230,6 @@
         }
       },
       "summary": "Merged pull request"
-    },
-    {
-      "type": "PushEvent",
-      "created_at": "2026-12-22T09:34:39Z",
-      "repo": "Karmanya03/RusmuX",
-      "url": "https://github.com/Karmanya03/RusmuX",
-      "payload": {
-        "repository_id": 1495257414,
-        "push_id": 55932197165,
-        "ref": "refs/heads/main",
-        "head": "b8c9e22a317467c28102e0ee4cab5b756481cc58",
-        "before": "ada55e57d0acd7e8d8ba7b3c683bf18da8356a22"
-      },
-      "summary": "Pushed changes"
-    },
-    {
-      "type": "PullRequestEvent",
-      "created_at": "2026-12-22T12:42:41Z",
-      "repo": "Karmanya03/RusmuX",
-      "url": "https://github.com/Karmanya03/RusmuX",
-      "payload": {
-        "action": "opened",
-        "number": 11,
-        "pull_request": {
-          "url": "https://api.github.com/repos/Karmanya03/RusmuX/pulls/11",
-          "id": 5976076755,
-          "number": 11,
-          "head": {
-            "ref": "feat/workspace-cwd-restore",
-            "sha": "01a5428e3fd73b005d77ff6fc24b166ed072c1dd",
-            "repo": {
-              "id": 1495257414,
-              "url": "https://api.github.com/repos/Karmanya03/RusmuX",
-              "name": "RusmuX"
-            }
-          },
-          "base": {
-            "ref": "main",
-            "sha": "7ecd56ba51207c983c11a121b3932d0ea63657df",
-            "repo": {
-              "id": 1495257414,
-              "url": "https://api.github.com/repos/Karmanya03/RusmuX",
-              "name": "RusmuX"
-            }
-          }
-        }
-      },
-      "summary": "Opened pull request"
     }
   ],
   "repository_selection": "stars",
@@ -1258,6 +1318,6 @@
         "levels": "00000000000000001421000000000010000000000000131141300111100110113314333212000100110000000000000000000000001100201002102212201110010112111001201011340101011003100010010000110100001000101001000000000001011001100111000000000000000000000000002010001000001111000001111110000000000000000000000000010001000000000000000000000000000000000000000000000200001100000004110011000"
       }
     ],
-    "updated_at": "2026-12-29T10:55Z"
+    "updated_at": "2026-12-29T16:50Z"
   }
 }
