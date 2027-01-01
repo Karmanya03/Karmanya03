@@ -3,12 +3,12 @@
   "name": "Karmanya Ravindra",
   "bio": "|| Offensive Security • Red Teaming • Security Engineering • Game Developement ||",
   "created_at": "2019-09-01T15:22:11Z",
-  "generated_at": "2027-01-01T06:29Z",
+  "generated_at": "2027-01-01T11:00Z",
   "totals": {
     "repos": 44,
     "stars": 45,
     "forks": 3,
-    "followers": 40,
+    "followers": 39,
     "following": 37,
     "commits": 758,
     "prs": 18,
@@ -367,7 +367,7 @@
       }
     },
     "Karmanya03/Karmanya03": {
-      "pushed_at": "2026-12-31T23:59:55Z",
+      "pushed_at": "2027-01-01T06:29:33Z",
       "languages": {
         "Python": 84783
       }
@@ -1116,7 +1116,7 @@
   "repository_selection": "stars",
   "trophies_raw": {
     "Stars": 45,
-    "Followers": 40,
+    "Followers": 39,
     "Repositories": 44,
     "Commits": 758,
     "Pull requests": 18,
@@ -1205,6 +1205,6 @@
         "levels": "00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"
       }
     ],
-    "updated_at": "2027-01-01T06:29Z"
+    "updated_at": "2027-01-01T11:00Z"
   }
 }
