@@ -67,8 +67,14 @@ I’m drawn to systems that reward careful exploration: tracing an Active Direct
 
 <!-- CONTRIBUTION_YEARS_START -->
 
-<details name="contribution-calendar" id="contribution-2026" open>
-<summary><strong>2026</strong> · 709 contributions in the last year</summary>
+<details name="contribution-calendar" id="contribution-2027" open>
+<summary><strong>2027</strong> · 709 contributions in the last year</summary>
+
+<p align="center"><img src="assets/panels/contributions-2027.svg" alt="Daily GitHub contributions for 2027" width="100%"></p>
+</details>
+
+<details name="contribution-calendar" id="contribution-2026">
+<summary><strong>2026</strong> · 709 contributions in 2026</summary>
 
 <p align="center"><img src="assets/panels/contributions-2026.svg" alt="Daily GitHub contributions for 2026" width="100%"></p>
 </details>
